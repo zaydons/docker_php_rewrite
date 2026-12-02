@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM php:8.5-apache@sha256:08af36df144462d84c7f16190557eec06cb9f656882685610b712a15eec54d46
+FROM php:8.6-apache@sha256:17e914da4f48db2a395f3a9e69206cd311b2d8dfdebc802477a31a69a246ecff
 
 LABEL org.opencontainers.image.source="https://github.com/zaydons/docker_php_rewrite" \
       org.opencontainers.image.description="PHP + Apache image with mod_rewrite and common extensions" \
